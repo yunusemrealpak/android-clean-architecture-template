@@ -1,0 +1,8 @@
+import org.gradle.api.JavaVersion
+
+object Constants {
+    const val COMPILE_SDK = 35
+    const val MIN_SDK = 26
+    const val TARGET_SDK = 35
+    val JAVA_VERSION = JavaVersion.VERSION_17
+}
